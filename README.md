@@ -73,7 +73,7 @@ A “rock-and-roll” gesture activates a falling-block minigame. Robot dance se
 
 ---
 
-## Repository Contents
+## Repository Contents (Semi-Vibe Coded)
 
 | File                                                    | Description                                                                                  |
 | ------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
@@ -82,7 +82,7 @@ A “rock-and-roll” gesture activates a falling-block minigame. Robot dance se
 
 ---
 
-## Key Algorithms (Semi-Vibe Coded)
+## Key Algorithms
 
 ### Servo Pose Execution (ESP32)
 
