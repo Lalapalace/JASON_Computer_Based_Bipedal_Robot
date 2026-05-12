@@ -84,7 +84,7 @@ A “rock-and-roll” gesture activates a falling-block minigame. Robot dance se
 
 ## Key Algorithms
 
-### Servo Pose Execution (ESP32)
+### Servo Pose Execution (ESP32)(Vibe Coded)
 
 * Maps locomotion states to servo angles
 * Converts angles to PWM pulse widths
